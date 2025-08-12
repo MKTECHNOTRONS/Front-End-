@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Form Validation</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <header class="signup-header">
+                <h1>Signup</h1>
+            </header>
+            <main class="signup-body">
+                <form action="#">
+                    <p>
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Type name:" required>
+                        <span id="nameError"></span>
+                    </p>
+
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="xyz@gmail.com" required>
+                        <span id="emailError"></span>
+                    </p>
+
+                    <p>
+                        <label for="password">Password</label>
+                        <input type="text" id="password" placeholder="at least 8 characters" required minlength="8" maxlength="30">
+                        <span id="paswordError"></span>
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Create Account" id="submitBtn">
+                    </p>
+                </form>
+            </main>
+            <footer class="signup-footer">
+                <p>Already have an account? <a href="">Login</a></p>
+            </footer>
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+</html>
